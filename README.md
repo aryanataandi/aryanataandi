@@ -1,5 +1,1 @@
-- 👋 Hi, I’m Aryanata Andipradana
-- 👀 I’m interested in Web Development
-- 🌱 I’m currently learning Front-End Development Stack
-- 💻 I’m working mostly using PHP
-- 📫 How to reach me at Twitter, Instagram and Telegram @aryanata_andi
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=aryanataandi&theme=0)](https://git-wrapped.com/profiles/aryanataandi)
